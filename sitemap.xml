@@ -1,27 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- À FINALISER après le déploiement : remplacer ORIGIN par l’URL publique exacte, sans barre finale. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/about.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/privacy.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/terms.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/tools/trip-planner.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://trafic-alerte-pro.netlify.app/pricing.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
+  <url><loc>https://ORIGIN/</loc></url>
+  <url><loc>https://ORIGIN/about.html</loc></url>
+  <url><loc>https://ORIGIN/contact.html</loc></url>
+  <url><loc>https://ORIGIN/guides.html</loc></url>
+  <url><loc>https://ORIGIN/privacy.html</loc></url>
+  <url><loc>https://ORIGIN/terms.html</loc></url>
+  <url><loc>https://ORIGIN/tools/trip-planner.html</loc></url>
 </urlset>

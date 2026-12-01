@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://VOTRE-PROJET.pages.dev/sitemap.xml
+# Remplacer ORIGIN par le domaine public exact après déploiement.
+Sitemap: https://ORIGIN/sitemap.xml

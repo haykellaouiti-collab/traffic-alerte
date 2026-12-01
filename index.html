@@ -6,7 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <title>Trafic Alerte — Itinéraires, sécurité routière et outils de conduite</title>
-    <meta name="description" content="Planifiez vos trajets, estimez les distances et durées, explorez des cartes et consultez des conseils pratiques de sécurité routière.">
+    <meta name="description" content="Préparez vos déplacements avec des itinéraires estimatifs, une carte interactive, un indicateur de vitesse GPS, des calculateurs et des conseils de sécurité routière.">
+    <meta name="theme-color" content="#090d16">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Trafic Alerte — Préparation de trajets et sécurité routière">
+    <meta property="og:description" content="Outils gratuits pour préparer un trajet, estimer un itinéraire et adopter une conduite plus sûre.">
     
     <!-- Balise de vérification Google Search Console -->
     <meta name="google-site-verification" content="pL6d6d0u4AJGMRSTwTJI539YIrtq3iVCi08YZ9IAChI" />
@@ -137,7 +141,7 @@
                         <i data-lucide="navigation" class="w-4 h-4 inline mr-1"></i> <span id="nav-3">Routage Intelligente</span>
                     </button>
                     <button onclick="GlobalCore.switchTab(4)" id="nav-tab-4" class="px-4 py-2 rounded-xl text-slate-600 dark:text-slate-300 hover:text-sky-600">
-                        <i data-lucide="radar" class="w-4 h-4 inline mr-1"></i> <span id="nav-4">Scanner Radar</span>
+                        <i data-lucide="radar" class="w-4 h-4 inline mr-1"></i> <span id="nav-4">Indicateur de vitesse</span>
                     </button>
                 </div>
 
@@ -221,7 +225,7 @@
                     <div class="w-12 h-12 rounded-xl bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-400 flex items-center justify-center mb-4">
                         <i data-lucide="radar" class="w-6 h-6"></i>
                     </div>
-                    <h3 class="text-lg font-bold font-orbitron text-main-title mb-1" id="card3-t">3. Scanner Radar</h3>
+                    <h3 class="text-lg font-bold font-orbitron text-main-title mb-1" id="card3-t">3. Indicateur de vitesse</h3>
                     <p class="text-body-p text-xs" id="card3-d">Alerte sonore de vitesse.</p>
                 </button>
             </div>
@@ -453,9 +457,9 @@
         <section id="content-tab-4" class="space-y-6 hidden">
             <div>
                 <h2 class="text-2xl sm:text-3xl font-black font-orbitron text-main-title flex items-center gap-3">
-                    <i data-lucide="radar" class="w-7 h-7 text-rose-600 dark:text-rose-500"></i> <span id="radar-title">Scanner Radar &amp; Vitesse Instantanée</span>
+                    <i data-lucide="radar" class="w-7 h-7 text-rose-600 dark:text-rose-500"></i> <span id="radar-title">Indicateur de vitesse GPS</span>
                 </h2>
-                <p class="text-body-p text-xs mt-1" id="radar-sub">Surveillance des radars et alertes sonores de vitesse.</p>
+                <p class="text-body-p text-xs mt-1" id="radar-sub">Vitesse estimée par GPS et alerte configurable selon un seuil saisi. Aucune base de radars n’est fournie.</p>
             </div>
 
             <div id="radarContainer" class="glass-card p-8 rounded-3xl relative overflow-hidden transition-all duration-300">
@@ -491,17 +495,17 @@
                 </div>
 
                 <div id="alertBanner" class="mt-6 hidden p-4 bg-rose-600 text-white font-black font-orbitron text-center rounded-2xl uppercase tracking-wider text-sm animate-bounce shadow-lg">
-                    🚨 <span id="txt-radar-alert">ALERTE RADAR ! DÉPASSEMENT DE VITESSE !</span> 🚨
+                    🚨 <span id="txt-radar-alert">ALERTE : SEUIL DE VITESSE DÉPASSÉ</span> 🚨
                 </div>
             </div>
 
             <div class="glass-card p-6 rounded-3xl space-y-3">
                 <div class="flex justify-between items-center">
                     <h3 class="text-sm font-bold font-orbitron text-main-title flex items-center gap-2">
-                        <i data-lucide="globe" class="w-4 h-4 text-rose-500"></i> <span id="lbl-radar-map">Carte des Radars</span>
+                        <i data-lucide="globe" class="w-4 h-4 text-rose-500"></i> <span id="lbl-radar-map">Carte du trajet</span>
                     </h3>
                     <span id="radarDistanceBadge" class="text-xs px-3 py-1 bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-400 font-bold rounded-lg border border-rose-300 dark:border-rose-800">
-                        Prochain Radar : -- km
+                        Données radars non disponibles
                     </span>
                 </div>
                 <div id="radarMap"></div>
@@ -516,7 +520,7 @@
                     <span class="text-xs font-black text-sky-600 dark:text-sky-400 uppercase tracking-widest">Dossiers Prévention & Télématique</span>
                     <h2 class="text-2xl sm:text-3xl font-black font-orbitron text-main-title">🚗 Guides de Sécurité Routière, Calcul d'Itinéraires & Éco-Conduite</h2>
                     <p class="text-body-p text-xs sm:text-sm leading-relaxed">
-                        Comprendre le calcul d'itinéraires temps réel, anticiper les zones de ralentissement et maîtriser les limitations de vitesse en milieu urbain, sur route nationale et sur autoroute.
+                        Comprendre les estimations d’itinéraire, préparer ses déplacements et adapter sa conduite aux conditions réelles et à la signalisation locale.
                     </p>
                 </div>
 
@@ -645,7 +649,7 @@
                     <div class="p-5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 space-y-2">
                         <h3 class="font-extrabold text-sm sm:text-base text-main-title">3. Mes déplacements et coordonnées GPS sont-ils sauvegardés ?</h3>
                         <p class="text-body-p text-xs sm:text-sm leading-relaxed">
-                            Non. Toutes les requêtes de géolocalisation et de simulation de vitesse s'exécutent exclusivement dans la mémoire temporaire de votre navigateur. Aucune historique de trajet n'est stocké dans une base de données externe.
+                            Les coordonnées nécessaires à une recherche d’itinéraire peuvent être transmises au service de routage tiers. Les fournisseurs cartographiques peuvent également recevoir des données techniques. Consultez la politique de confidentialité pour plus de détails.
                         </p>
                     </div>
                     <div class="p-5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 space-y-2">
@@ -686,24 +690,24 @@
                 <div>
                     <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Modules de l'Application</h4>
                     <ul class="space-y-2">
-                        <li><a href="/" class="hover:text-sky-500 transition">Portail Principal (Épargne & Finance)</a></li>
-                        <li><button onclick="GlobalCore.switchTab(2)" class="hover:text-sky-500 transition">Suivi GPS Matériel en Temps Réel</button></li>
-                        <li><button onclick="GlobalCore.switchTab(3)" class="hover:text-sky-500 transition">Calcul d'Itinéraires OSRM & Trafic</button></li>
-                        <li><button onclick="GlobalCore.switchTab(4)" class="hover:text-sky-500 transition">Scanner Radar & Alertes Sonores</button></li>
-                        <li><a href="#guides-routiers-section" class="hover:text-sky-500 transition">Guides de Sécurité Routière</a></li>
+                        <li><a href="/" class="hover:text-sky-500 transition">Accueil Trafic Alerte</a></li>
+                        <li><button onclick="GlobalCore.switchTab(2)" class="hover:text-sky-500 transition">Position GPS (si autorisée)</button></li>
+                        <li><button onclick="GlobalCore.switchTab(3)" class="hover:text-sky-500 transition">Calcul d’itinéraires estimatifs</button></li>
+                        <li><button onclick="GlobalCore.switchTab(4)" class="hover:text-sky-500 transition">Indicateur de vitesse GPS</button></li>
+                        <li><a href="/guides.html" class="hover:text-sky-500 transition">Guides de sécurité routière</a></li>
                         <li><a href="#faq-routiere-section" class="hover:text-sky-500 transition">Barème Distances d'Arrêt & FAQ</a></li>
-                        <li><a href="/boussole-goals/" class="hover:text-sky-500 transition">Application Boussole & Goals</a></li>
+                        
                     </ul>
                 </div>
 
                 <div>
                     <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Informations Légales & Conformité</h4>
                     <ul class="space-y-2">
-                        <li><button onclick="GlobalCore.openLegalModal('about')" class="hover:text-sky-500 transition underline">À propos de Trafic Alerte</button></li>
+                        <li><a href="/about.html" class="hover:text-sky-500 transition underline">À propos de Trafic Alerte</a></li>
                         <li><a href="/privacy.html" class="hover:text-sky-500 transition underline">Politique de Confidentialité (Page Dédiée)</a></li>
                         <li><button onclick="GlobalCore.openLegalModal('privacy')" class="hover:text-sky-500 transition underline">Gestion des Cookies (AdSense)</button></li>
-                        <li><button onclick="GlobalCore.openLegalModal('terms')" class="hover:text-sky-500 transition underline">Conditions d'Utilisation & Avertissement</button></li>
-                        <li><button onclick="GlobalCore.openLegalModal('contact')" class="hover:text-sky-500 transition underline">Contact Éditeur</button></li>
+                        <li><a href="/terms.html" class="hover:text-sky-500 transition underline">Conditions d’utilisation</a></li>
+                        <li><a href="/contact.html" class="hover:text-sky-500 transition underline">Contact éditeur</a></li>
                     </ul>
                 </div>
             </div>
@@ -774,13 +778,13 @@
             const translations = {
                 fr: {
                     subhead: "Outil de planification et de sécurité routière",
-                    nav1: "Présentation", nav2: "Localisation", nav3: "Routage Intelligente", nav4: "Scanner Radar",
+                    nav1: "Présentation", nav2: "Localisation", nav3: "Routage Intelligente", nav4: "Indicateur de vitesse",
                     heroTitle: "Système de Routage Mondial <br><span class='text-sub-title'>& Conditions de trajet estimées</span>",
                     heroDesc: "Banque mondiale complète de pays triés par ordre alphabétique, traduction intégrale des cartes et sélection directe de la destination sur la carte.",
                     circleTitle: "BANQUE MONDIALE", circleSub: "7 Langues & Estimation de trajet",
                     card1t: "1. Localisation", card1d: "Suivi GPS matériel.",
                     card2t: "2. Routage Intelligente", card2d: "Tous pays & Trafic 5 min.",
-                    card3t: "3. Scanner Radar", card3d: "Alerte sonore de vitesse.",
+                    card3t: "3. Indicateur de vitesse", card3d: "Alerte sonore de vitesse.",
                     locTitle: "Localisation GPS", locSub: "Positionnement synchronisé matériel.",
                     btnGpsAct: "Activer Suivi Réel GPS", lblLat: "Latitude", lblLng: "Longitude", lblZone: "Zone Actuelle", lblMode: "Mode GPS",
                     routeTabTitle: "Module de Routage Mondial & Trafic", routeTabSub: "Sélectionnez par Continent / Pays / Villes ou directement par clic sur la carte :",
@@ -789,9 +793,9 @@
                     btnGenerate: "Générer les 03 Itinéraires Détaillés (OSRM Real Route)", timerLabel: "Actualisation de l’itinéraire :",
                     mapLegend: "Carte Routière Réelle & Suivi (Couleurs indicatives, non issues de capteurs de trafic en direct)",
                     btnSimStart: "Lancer la Simulation", btnSimPause: "Pause",
-                    radarTitle: "Scanner Radar & Vitesse Instantanée", radarSub: "Surveillance des radars et alertes sonores de vitesse.",
+                    radarTitle: "Indicateur de vitesse GPS", radarSub: "Vitesse estimée par GPS et alerte configurable selon un seuil saisi. Aucune base de radars n’est fournie.",
                     lblSpeedInst: "Vitesse Instantanée", lblSpeedLimit: "Limitation de vitesse :", lblSpeedTest: "Testeur de Vitesse (Simulation)",
-                    txtRadarAlert: "ALERTE RADAR ! DÉPASSEMENT DE VITESSE !", lblRadarMap: "Carte des Radars", txtAudio: "Audio Actif",
+                    txtRadarAlert: "ALERTE : SEUIL DE VITESSE DÉPASSÉ", lblRadarMap: "Carte du trajet", txtAudio: "Audio Actif",
                     rt1Tag: "Itinéraire #1 — Principal", rt2Tag: "Itinéraire #2 — Alternative", rt3Tag: "Itinéraire #3 — Évitement",
                     rt1Title: "Itinéraire calculé", rt2Title: "Alternative non vérifiée", rt3Title: "Alternative non disponible",
                     rtTrafficLbl: "État indicatif", rtEtaLbl: "Temps d'arrivée estimé",
@@ -799,13 +803,13 @@
                 },
                 ar: {
                     subhead: "النواة v63 — ترجمة شاملة وبنك دول كلي",
-                    nav1: "العرض", nav2: "الموقع", nav3: "التوجيه الذكي", nav4: "ماسح الرادار",
+                    nav1: "العرض", nav2: "الموقع", nav3: "التوجيه الذكي", nav4: "مؤشر السرعة",
                     heroTitle: "نظام التوجيه العالمي <br><span class='text-sub-title'>و حركة المرور المباشرة</span>",
                     heroDesc: "تغطية كليّة لجميع دول العالم مرتبة أبجدياً، ترجمة كاملة للبطاقات والخريطة، مع إمكانية النقر المباشر لاختيار الوجهة.",
                     circleTitle: "البنك العالمي", circleSub: "7 لغات وتحديث كل 5 دقائق",
                     card1t: "1. تحديد الموقع", card1d: "تتبع عبر GPS.",
                     card2t: "2. التوجيه الذكي", card2d: "كل الدول وتحديث المرور.",
-                    card3t: "3. ماسح الرادار", card3d: "تنبيه صوتي للسرعة.",
+                    card3t: "3. مؤشر السرعة", card3d: "تنبيه صوتي للسرعة.",
                     locTitle: "تحديد الموقع GPS", locSub: "مزامنة الموقع فورياً.",
                     btnGpsAct: "تفعيل تتبع GPS", lblLat: "خط العرض", lblLng: "خط الطول", lblZone: "المنطقة الحالية", lblMode: "وضع GPS",
                     routeTabTitle: "وحدة التوجيه العالمي وحركة المرور", routeTabSub: "اختر حسب القارة / الدولة / المدينة أو بالنقر مباشرة على الخريطة:",
@@ -814,9 +818,9 @@
                     btnGenerate: "إنشاء المسارات الثلاثة التفصيلية", timerLabel: "التحديث القادم لحركة المرور:",
                     mapLegend: "خريطة الطرق المباشرة (أخضر = سلس | برتقالي = متوسط | أحمر = مزدحم)",
                     btnSimStart: "بدء المحاكاة", btnSimPause: "إيقاف مؤقت",
-                    radarTitle: "ماسح الرادار والسرعة الفورية", radarSub: "مراقبة الرادارات والتنبيهات الصوتية للسرعة.",
+                    radarTitle: "مؤشر السرعة عبر GPS", radarSub: "مراقبة الرادارات والتنبيهات الصوتية للسرعة.",
                     lblSpeedInst: "السرعة الفورية", lblSpeedLimit: "حد السرعة المسموح:", lblSpeedTest: "اختبار السرعة (محاكاة)",
-                    txtRadarAlert: "تنبيه رادار! تجاوزت السرعة المسموح بها!", lblRadarMap: "خريطة الرادارات", txtAudio: "الصوت مفعل",
+                    txtRadarAlert: "تنبيه: تم تجاوز حد السرعة الذي اخترته", lblRadarMap: "خريطة المسار", txtAudio: "الصوت مفعل",
                     rt1Tag: "المسار #1 — الرئيسي", rt2Tag: "المسار #2 — البديل", rt3Tag: "المسار #3 — الإلتفافي",
                     rt1Title: "طريق سيّار مباشر", rt2Title: "طريق وطنية", rt3Title: "مسار جهوي",
                     rtTrafficLbl: "حركة المرور", rtEtaLbl: "الزمن المتوقع للوصول",
@@ -824,13 +828,13 @@
                 },
                 en: {
                     subhead: "Core v63 — Full Multilingual & Worldwide Country Bank",
-                    nav1: "Overview", nav2: "Location", nav3: "Smart Routing", nav4: "Radar Scanner",
+                    nav1: "Overview", nav2: "Location", nav3: "Smart Routing", nav4: "GPS speed indicator",
                     heroTitle: "Global Routing System <br><span class='text-sub-title'>& Live Real Traffic</span>",
                     heroDesc: "Complete worldwide countries bank alphabetically sorted, full interface and cards translation, direct map destination selection.",
                     circleTitle: "GLOBAL BANK", circleSub: "7 Languages & 5 Min Traffic",
                     card1t: "1. Location", card1d: "Hardware GPS tracking.",
                     card2t: "2. Smart Routing", card2d: "All countries & 5 min traffic.",
-                    card3t: "3. Radar Scanner", card3d: "Audio speed alert.",
+                    card3t: "3. GPS speed indicator", card3d: "Audio speed alert.",
                     locTitle: "GPS Location", locSub: "Hardware position sync.",
                     btnGpsAct: "Enable Live GPS", lblLat: "Latitude", lblLng: "Longitude", lblZone: "Current Zone", lblMode: "GPS Mode",
                     routeTabTitle: "Global Routing & Traffic Module", routeTabSub: "Select by Continent / Country / Cities or click directly on the map:",
@@ -839,9 +843,9 @@
                     btnGenerate: "Generate 03 Detailed Routes (OSRM Real Route)", timerLabel: "Next route recalculation in:",
                     mapLegend: "Real Road Map (Green = Clear | Orange = Moderate | Red = Heavy)",
                     btnSimStart: "Start Simulation", btnSimPause: "Pause",
-                    radarTitle: "Radar Scanner & Instant Speed", radarSub: "Speed camera monitoring and acoustic alerts.",
+                    radarTitle: "GPS speed indicator", radarSub: "GPS speed and a configurable warning threshold. No verified camera database.",
                     lblSpeedInst: "Instant Speed", lblSpeedLimit: "Speed Limit:", lblSpeedTest: "Speed Simulator",
-                    txtRadarAlert: "RADAR WARNING! SPEED LIMIT EXCEEDED!", lblRadarMap: "Radar Map", txtAudio: "Audio Active",
+                    txtRadarAlert: "WARNING: YOUR SELECTED SPEED THRESHOLD WAS EXCEEDED", lblRadarMap: "Route map", txtAudio: "Audio Active",
                     rt1Tag: "Route #1 — Main", rt2Tag: "Route #2 — Alternative", rt3Tag: "Route #3 — Bypass",
                     rt1Title: "Direct Express Highway", rt2Title: "National Road", rt3Title: "Regional Variant",
                     rtTrafficLbl: "Overall Traffic", rtEtaLbl: "Estimated Arrival Time",
@@ -849,13 +853,13 @@
                 },
                 pt: {
                     subhead: "Núcleo v63 — Multilíngue Integral & Banco Mundial",
-                    nav1: "Visão Geral", nav2: "Localização", nav3: "Roteamento Inteligente", nav4: "Scanner de Radar",
+                    nav1: "Visão Geral", nav2: "Localização", nav3: "Roteamento Inteligente", nav4: "Indicador de velocidade",
                     heroTitle: "Sistema de Roteamento Global <br><span class='text-sub-title'>& Tráfego em Tempo Real</span>",
                     heroDesc: "Banco mundial completo de países em ordem alfabética, tradução total dos cartões e escolha no mapa.",
                     circleTitle: "BANCO MUNDIAL", circleSub: "7 Idiomas e Tráfego 5 Min",
                     card1t: "1. Localização", card1d: "Rastreamento GPS.",
                     card2t: "2. Roteamento Inteligente", card2d: "Todos os países & Tráfego.",
-                    card3t: "3. Scanner de Radar", card3d: "Alerta sonoro de velocidade.",
+                    card3t: "3. Indicador de velocidade GPS", card3d: "Limite de alerta configurável pelo utilizador.",
                     locTitle: "Localização GPS", locSub: "Sincronização de GPS.",
                     btnGpsAct: "Ativar GPS ao Vivo", lblLat: "Latitude", lblLng: "Longitude", lblZone: "Zona Atual", lblMode: "Modo GPS",
                     routeTabTitle: "Módulo de Roteamento Global & Tráfego", routeTabSub: "Selecione por Continente / País / Cidades ou clique no mapa:",
@@ -864,9 +868,9 @@
                     btnGenerate: "Gerar as 03 Rotas Detalhadas", timerLabel: "Próxima atualização de tráfego:",
                     mapLegend: "Mapa Rodoviário Real (Verde = Fluido | Laranja = Moderado | Vermelho = Denso)",
                     btnSimStart: "Iniciar Simulação", btnSimPause: "Pausa",
-                    radarTitle: "Scanner de Radar e Velocidade Instantânea", radarSub: "Monitoramento de radares e alertas sonoros.",
+                    radarTitle: "Indicador de velocidade GPS", radarSub: "Velocidade GPS e limite de alerta configurável. Sem base de radares verificada.",
                     lblSpeedInst: "Velocidade Instantânea", lblSpeedLimit: "Limite de velocidade:", lblSpeedTest: "Testador de Velocidade",
-                    txtRadarAlert: "ALERTA DE RADAR! EXCESSO DE VELOCIDADE!", lblRadarMap: "Mapa de Radares", txtAudio: "Áudio Ativo",
+                    txtRadarAlert: "ALERTA: LIMITE DE VELOCIDADE CONFIGURADO EXCEDIDO", lblRadarMap: "Mapa de ruta", txtAudio: "Áudio Ativo",
                     rt1Tag: "Rota #1 — Principal", rt2Tag: "Rota #2 — Alternativa", rt3Tag: "Rota #3 — Desvio",
                     rt1Title: "Via Expressa Direta", rt2Title: "Estrada Nacional", rt3Title: "Variante Regional",
                     rtTrafficLbl: "Tráfego Geral", rtEtaLbl: "Tempo Estimado de Chegada",
@@ -874,13 +878,13 @@
                 },
                 zh: {
                     subhead: "核心 v63 — 全语言完整版与全球国家库",
-                    nav1: "概述", nav2: "定位", nav3: "智能路线", nav4: "雷达扫描",
+                    nav1: "概述", nav2: "定位", nav3: "智能路线", nav4: "GPS速度指示器",
                     heroTitle: "全球路线规划系统 <br><span class='text-sub-title'>与实时交通路况</span>",
                     heroDesc: "按字母顺序排列的完整全球国家库，卡片与地图全语言支持，支持在地图上直接选择终点。",
                     circleTitle: "全球国家库", circleSub: "7种语言与5分钟实时路况",
                     card1t: "1. 定位", card1d: "硬件GPS实时追踪。",
                     card2t: "2. 智能路线", card2d: "全球国家与5分钟路况。",
-                    card3t: "3. 雷达扫描", card3d: "超速声音警报。",
+                    card3t: "3. GPS速度指示器", card3d: "超速声音警报。",
                     locTitle: "GPS 定位", locSub: "实时硬件位置同步。",
                     btnGpsAct: "开启实时GPS", lblLat: "纬度", lblLng: "经度", lblZone: "当前区域", lblMode: "GPS模式",
                     routeTabTitle: "全球路线与实时交通模块", routeTabSub: "按大洲/国家/城市选择，或直接在地图上点击：",
@@ -889,9 +893,9 @@
                     btnGenerate: "生成3条详细路线（OSRM真实路线）", timerLabel: "下一次实时交通刷新：",
                     mapLegend: "真实道路地图（绿色=畅通 | 橙色=缓行 | 红色=拥堵）",
                     btnSimStart: "开始模拟", btnSimPause: "暂停",
-                    radarTitle: "雷达扫描与实时车速", radarSub: "测速雷达监控与声音警报。",
+                    radarTitle: "GPS速度指示器", radarSub: "GPS速度和可配置提醒阈值。不提供经过验证的测速摄像头数据库。",
                     lblSpeedInst: "实时车速", lblSpeedLimit: "限速标准：", lblSpeedTest: "速度模拟测试",
-                    txtRadarAlert: "雷达警报！您已超速！", lblRadarMap: "雷达分布图", txtAudio: "声音已开启",
+                    txtRadarAlert: "警告：已超过您设定的速度阈值", lblRadarMap: "路线地图", txtAudio: "声音已开启",
                     rt1Tag: "路线 #1 — 主路线", rt2Tag: "路线 #2 — 备选路线", rt3Tag: "路线 #3 — 绕行路线",
                     rt1Title: "直达高速公路", rt2Title: "国道", rt3Title: "区域道路",
                     rtTrafficLbl: "整体路况", rtEtaLbl: "预计到达时间",
@@ -899,13 +903,13 @@
                 },
                 ja: {
                     subhead: "コア v63 — 完全多言語対応＆全世界国家データベース",
-                    nav1: "概要", nav2: "現在地", nav3: "スマートルート", nav4: "オービスレーダー",
+                    nav1: "概要", nav2: "現在地", nav3: "スマートルート", nav4: "GPS速度インジケーター",
                     heroTitle: "全世界ルート案内システム <br><span class='text-sub-title'>＆ リアルタイム交通情報</span>",
                     heroDesc: "アルファベット順に整理された全世界国家データベース。カード情報の全多言語化と地図クリック目的地選択を搭載。",
                     circleTitle: "全世界データ", circleSub: "7言語対応＆5分更新",
                     card1t: "1. 現在地", card1d: "GPSリアルタイム追跡。",
                     card2t: "2. スマートルート", card2d: "全国家対応＆5分交通更新。",
-                    card3t: "3. オービスレーダー", card3d: "速度超過警告音。",
+                    card3t: "3. GPS速度インジケーター", card3d: "速度超過警告音。",
                     locTitle: "GPS現在地", locSub: "位置情報の同期。",
                     btnGpsAct: "GPS追跡を開始", lblLat: "緯度", lblLng: "経度", lblZone: "現在エリア", lblMode: "GPSモード",
                     routeTabTitle: "全世界ルート＆交通情報モジュール", routeTabSub: "大陸 / 国 / 都市を選択、または地図上を直接クリック：",
@@ -914,9 +918,9 @@
                     btnGenerate: "3つの詳細ルートを生成", timerLabel: "次の交通情報更新まで：",
                     mapLegend: "実道路マップ（緑＝順調 | 橙＝混雑 | 赤＝渋滞）",
                     btnSimStart: "シミュレーション開始", btnSimPause: "一時停止",
-                    radarTitle: "オービスレーダー＆速度メーター", radarSub: "速度取締カメラと警告音案内。",
+                    radarTitle: "GPS速度インジケーター", radarSub: "GPS速度と設定可能な警告しきい値。検証済みカメラ情報はありません。",
                     lblSpeedInst: "現在の速度", lblSpeedLimit: "制限速度：", lblSpeedTest: "速度シミュレーター",
-                    txtRadarAlert: "レーダー警告！速度超過です！", lblRadarMap: "レーダーマップ", txtAudio: "音声有効",
+                    txtRadarAlert: "警告：設定した速度しきい値を超えました", lblRadarMap: "ルートマップ", txtAudio: "音声有効",
                     rt1Tag: "ルート #1 — メイン", rt2Tag: "ルート #2 — 迂回路", rt3Tag: "ルート #3 — 地域道",
                     rt1Title: "直行高速道路", rt2Title: "国道", rt3Title: "県道・地域道路",
                     rtTrafficLbl: "全体交通状況", rtEtaLbl: "到着予想時間",
@@ -924,13 +928,13 @@
                 },
                 ru: {
                     subhead: "Ядро v63 — Полная мультиязычность и глобальная база",
-                    nav1: "Обзор", nav2: "Локация", nav3: "Маршрутизация", nav4: "Радар-сканер",
+                    nav1: "Обзор", nav2: "Локация", nav3: "Маршрутизация", nav4: "Индикатор скорости GPS",
                     heroTitle: "Глобальная система маршрутов <br><span class='text-sub-title'>и трафик в реальном времени</span>",
                     heroDesc: "Полный список стран по алфавиту, полная переводная адаптация карточек и выбор финиша прямо на карте.",
                     circleTitle: "ГЛОБАЛЬНАЯ БАЗА", circleSub: "7 языков и трафик 5 мин",
                     card1t: "1. Локация", card1d: "GPS-отслеживание.",
                     card2t: "2. Маршрутизация", card2d: "Все страны и трафик 5 мин.",
-                    card3t: "3. Радар-сканер", card3d: "Звуковое предупреждение.",
+                    card3t: "3. Индикатор скорости GPS", card3d: "Звуковое предупреждение.",
                     locTitle: "GPS Локация", locSub: "Синхронизация GPS.",
                     btnGpsAct: "Включить живой GPS", lblLat: "Широта", lblLng: "Долгота", lblZone: "Текущая зона", lblMode: "Режим GPS",
                     routeTabTitle: "Модуль маршрутов и трафика", routeTabSub: "Выберите континент / страну / город или нажмите на карту:",
@@ -939,9 +943,9 @@
                     btnGenerate: "Сгенерировать 3 детализированных маршрута", timerLabel: "Следующее обновление пробок через:",
                     mapLegend: "Реальная карта дорог (Зеленый = Свободно | Оранжевый = Плотный | Красный = Пробка)",
                     btnSimStart: "Запустить симуляцию", btnSimPause: "Пауза",
-                    radarTitle: "Радар-сканер и текущая скорость", radarSub: "Мониторинг радаров и звуковые оповещения.",
+                    radarTitle: "Индикатор скорости GPS", radarSub: "Скорость GPS и настраиваемый порог предупреждения. Проверенной базы камер нет.",
                     lblSpeedInst: "Текущая скорость", lblSpeedLimit: "Ограничение скорости:", lblSpeedTest: "Симулятор скорости",
-                    txtRadarAlert: "ВНИМАНИЕ! ПРЕВЫШЕНИЕ СКОРОСТИ!", lblRadarMap: "Карта радаров", txtAudio: "Звук включен",
+                    txtRadarAlert: "ВНИМАНИЕ: ПРЕВЫШЕН ВЫБРАННЫЙ ПОРОГ СКОРОСТИ", lblRadarMap: "Карта маршрута", txtAudio: "Звук включен",
                     rt1Tag: "Маршрут #1 — Главный", rt2Tag: "Маршрут #2 — Альтернативный", rt3Tag: "Маршрут #3 — Объездной",
                     rt1Title: "Прямая автомагистраль", rt2Title: "Национальная трасса", rt3Title: "Региональная дорога",
                     rtTrafficLbl: "Общий трафик", rtEtaLbl: "Расчетное время прибытия",
@@ -1475,24 +1479,24 @@
                         about: {
                             title: "À propos de Trafic Alerte",
                             body: `
-                                <p><strong>Trafic Alerte</strong> est une application Web interactive d'aide à la navigation, de calcul d'itinéraires multi-variantes (propulsée par OSRM et OpenStreetMap) et de sensibilisation au respect des limitations de vitesse.</p>
-                                <p>Conçue pour les conducteurs internationaux, l'interface est intégralement traduite en 7 langues (Français, Arabe, Anglais, Portugais, Chinois, Japonais, Russe) et couvre les principales villes des six continents.</p>
-                                <p><strong>Responsable de la publication :</strong> Haykel Laouiti, ingénieur en génie mécanique et développeur d'applications web.</p>
+                                <p><strong>Trafic Alerte</strong> propose des outils de préparation de trajets, de cartographie, d’estimation et de sensibilisation à la sécurité routière.</p>
+                                <p>Les itinéraires reposent sur des services cartographiques et de routage tiers. Les estimations ne constituent pas des données de circulation en direct. L’application ne fournit pas de base de radars vérifiés ni de limitations de vitesse officielles.</p>
+                                <p><strong>Éditeur :</strong> Haykel Laouiti. Pour toute question, consultez la page Contact.</p>
                             `
                         },
                         privacy: {
                             title: "Politique de Confidentialité, Géolocalisation & Cookies",
                             body: `
-                                <p><strong>1. Données de géolocalisation (GPS) :</strong> Lorsque vous activez le suivi GPS matériel, vos coordonnées (latitude, longitude) sont traitées uniquement en mémoire vive dans votre navigateur pour centrer la carte et calculer votre itinéraire. Aucune trace GPS n'est enregistrée ni transmise à nos serveurs.</p>
-                                <p><strong>2. Publicité Google AdSense et Cookies :</strong> Ce site utilise Google AdSense pour diffuser des annonces. Des fournisseurs tiers, y compris Google, utilisent des cookies pour diffuser des annonces en fonction des visites antérieures des utilisateurs sur ce site Web ou sur d'autres sites Web.</p>
+                                <p><strong>1. Géolocalisation :</strong> la position n’est utilisée que si vous autorisez le navigateur. Les coordonnées nécessaires à une recherche d’itinéraire peuvent être transmises au service de routage tiers. Les fournisseurs cartographiques peuvent recevoir des données techniques comme l’adresse IP.</p>
+                                <p><strong>2. Publicité :</strong> le site contient un code AdSense qui ne signifie pas que le site ou le compte est approuvé. Si les annonces sont activées, Google et ses partenaires peuvent utiliser des cookies ou technologies similaires conformément aux choix de consentement et aux règles applicables.</p>
                                 <p><strong>3. Désactivation de la publicité personnalisée :</strong> Vous pouvez gérer vos préférences publicitaires à tout moment via les <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-sky-600 underline font-bold">Paramètres des annonces Google</a> ou sur <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer" class="text-sky-600 underline font-bold">www.aboutads.info</a>.</p>
                             `
                         },
                         terms: {
                             title: "Conditions d'Utilisation & Avertissement Routier",
                             body: `
-                                <p><strong>1. Primauté du Code de la Route :</strong> Les estimations de temps de trajet, états du trafic et limitations de vitesse affichés sur <em>Trafic Alerte</em> sont fournis à titre strictement indicatif. La signalisation routière officielle implantée sur la chaussée prévaut en toutes circonstances.</p>
-                                <p><strong>2. Sécurité :</strong> Ne manipulez jamais l'écran de votre appareil lorsque votre véhicule est en mouvement.</p>
+                                <p><strong>1. Limites :</strong> les itinéraires, distances, durées, positions GPS, calculs et simulations sont indicatifs et peuvent être incomplets ou inexacts. Le site ne fournit pas de données de trafic en direct ni de base de radars vérifiés.</p>
+                                <p><strong>2. Sécurité :</strong> la signalisation et les autorités locales prévalent. Ne manipulez pas l’écran lorsque le véhicule est en mouvement.</p>
                             `
                         },
                         contact: {
@@ -1502,7 +1506,7 @@
                                 <div class="p-4 bg-slate-100 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2">
                                     <p><strong>Éditeur :</strong> Haykel Laouiti</p>
                                     <p><strong>Email :</strong> <a href="mailto:haykellaouiti@gmail.com" class="text-sky-600 font-bold underline">haykellaouiti@gmail.com</a></p>
-                                    <p><strong>Localisation :</strong> La Marsa, Tunis, Tunisie</p>
+                                    
                                 </div>
                             `
                         }
