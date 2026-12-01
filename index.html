@@ -85,6 +85,10 @@
         [dir="rtl"] .text-right-rtl { text-align: right; }
         [dir="rtl"] .flex-row-rtl { flex-direction: row-reverse; }
     </style>
+
+    <!-- Code Google AdSense Global -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3266873353292561"
+         crossorigin="anonymous"></script>
     <!-- Données Structurées Schema.org pour Google -->
     <script type="application/ld+json">
     {
@@ -166,13 +170,6 @@
 
 
     <!-- MAIN CONTAINER -->
-
-        <section id="premium-access" class="glass-card rounded-3xl p-6 mb-8 space-y-4">
-          <div><p class="text-xs font-bold uppercase tracking-wider text-sky-500">Compte et options</p><h2 class="text-2xl font-black">Passez à Trafic Alerte Premium</h2><p class="text-body-p mt-2">La version gratuite reste disponible. Les fonctionnalités Premium seront activées uniquement après confirmation sécurisée de l’abonnement.</p></div>
-          <div class="grid md:grid-cols-2 gap-4"><div class="rounded-2xl border p-5"><h3 class="font-bold text-lg">Gratuit</h3><p class="text-sm mt-2">Outils de base et accès aux guides publics.</p><p class="text-xs text-slate-500 mt-3">Sans paiement</p></div><div class="rounded-2xl border-2 border-sky-500 p-5"><h3 class="font-bold text-lg">Premium</h3><p class="text-sm mt-2">Fonctions avancées à définir et à activer après configuration de ton compte marchand.</p><button id="premiumMonthly" class="mt-4 px-4 py-3 rounded-xl bg-sky-600 text-white font-bold w-full">Choisir Premium mensuel</button><p id="billingNotice" class="text-xs mt-3 text-slate-500">Paiement indisponible tant que les identifiants Dodo ne sont pas configurés.</p></div></div>
-          <div class="flex flex-wrap gap-3 text-sm"><button id="googleSignIn" class="underline">Connexion Google (à configurer)</button><button id="googleSignOut" class="underline">Déconnexion</button><span id="authStatus" aria-live="polite">Non connecté</span></div>
-        </section>
-
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow">
 
         <!-- ONGLET 1 : PRÉSENTATION -->
@@ -700,7 +697,7 @@
                 </div>
 
                 <div>
-                    <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Informations légales</h4>
+                    <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Informations Légales & Conformité</h4>
                     <ul class="space-y-2">
                         <li><button onclick="GlobalCore.openLegalModal('about')" class="hover:text-sky-500 transition underline">À propos de Trafic Alerte</button></li>
                         <li><a href="/privacy.html" class="hover:text-sky-500 transition underline">Politique de Confidentialité (Page Dédiée)</a></li>
@@ -1543,9 +1540,5 @@
             GlobalCore.checkSpeedRadar(0);
         };
     </script>
-
-<script type="module" src="/js/firebase-auth.js"></script>
-
-    <script type="module" src="./js/firebase-auth.js"></script>
 </body>
 </html>
