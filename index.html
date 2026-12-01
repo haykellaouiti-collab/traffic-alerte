@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trafic Alerte v63 — Système Global Multilingue & Routage Réel</title>
-    <meta name="description" content="Système de routage mondial, trafic réel dynamique, alertes radars et géolocalisation en temps réel.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <title>Trafic Alerte — Itinéraires, sécurité routière et outils de conduite</title>
+    <meta name="description" content="Planifiez vos trajets, estimez les distances et durées, explorez des cartes et consultez des conseils pratiques de sécurité routière.">
     
     <!-- Balise de vérification Google Search Console -->
     <meta name="google-site-verification" content="pL6d6d0u4AJGMRSTwTJI539YIrtq3iVCi08YZ9IAChI" />
@@ -84,20 +85,15 @@
         [dir="rtl"] .text-right-rtl { text-align: right; }
         [dir="rtl"] .flex-row-rtl { flex-direction: row-reverse; }
     </style>
-
-    <!-- Code Google AdSense Global -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3266873353292561"
-         crossorigin="anonymous"></script>
     <!-- Données Structurées Schema.org pour Google -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "Trafic Alerte v63",
-      "url": "https://haykellaouiti-collab.github.io/traffic-alerte/",
+      "name": "Trafic Alerte",
       "applicationCategory": "NavigationApplication",
       "operatingSystem": "Web, Android, iOS",
-      "description": "Système mondial multilingue de routage OSRM, suivi GPS en temps réel, prévention routière et guides de sécurité au volant.",
+      "description": "Outil web multilingue d’aide à la planification de trajets, de cartographie et de sensibilisation à la sécurité routière.",
       "author": {
         "@type": "Person",
         "name": "Haykel Laouiti"
@@ -106,6 +102,8 @@
     </script>
 </head>
 <body class="min-h-screen flex flex-col justify-between selection:bg-sky-500 selection:text-white">
+
+    <div class="max-w-7xl mx-auto px-4 pt-3" role="note"><p class="text-xs text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900 rounded-lg p-3">Information importante : les itinéraires et durées sont des estimations OSRM/OpenStreetMap. Cette application ne fournit pas de données de circulation, de radars ni de limitations de vitesse vérifiés en temps réel. Vérifiez toujours la signalisation officielle.</p></div>
 
     <!-- BARRE DE NAVIGATION -->
     <nav class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-300 dark:border-slate-800 shadow-sm">
@@ -119,7 +117,7 @@
                     </div>
                     <div>
                         <span class="text-2xl font-black font-orbitron tracking-tight text-main-title">TRAFIC<span class="text-sky-600 dark:text-sky-400">ALERTE</span></span>
-                        <p class="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400 tracking-wider" id="txt-subhead">Noyau v63 — Multilingue Intégral & Banque Mondiale</p>
+                        <p class="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400 tracking-wider" id="txt-subhead">Outil de planification et de sécurité routière</p>
                     </div>
                 </a>
 
@@ -168,6 +166,13 @@
 
 
     <!-- MAIN CONTAINER -->
+
+        <section id="premium-access" class="glass-card rounded-3xl p-6 mb-8 space-y-4">
+          <div><p class="text-xs font-bold uppercase tracking-wider text-sky-500">Compte et options</p><h2 class="text-2xl font-black">Passez à Trafic Alerte Premium</h2><p class="text-body-p mt-2">La version gratuite reste disponible. Les fonctionnalités Premium seront activées uniquement après confirmation sécurisée de l’abonnement.</p></div>
+          <div class="grid md:grid-cols-2 gap-4"><div class="rounded-2xl border p-5"><h3 class="font-bold text-lg">Gratuit</h3><p class="text-sm mt-2">Outils de base et accès aux guides publics.</p><p class="text-xs text-slate-500 mt-3">Sans paiement</p></div><div class="rounded-2xl border-2 border-sky-500 p-5"><h3 class="font-bold text-lg">Premium</h3><p class="text-sm mt-2">Fonctions avancées à définir et à activer après configuration de ton compte marchand.</p><button id="premiumMonthly" class="mt-4 px-4 py-3 rounded-xl bg-sky-600 text-white font-bold w-full">Choisir Premium mensuel</button><p id="billingNotice" class="text-xs mt-3 text-slate-500">Paiement indisponible tant que les identifiants Dodo ne sont pas configurés.</p></div></div>
+          <div class="flex flex-wrap gap-3 text-sm"><button id="googleSignIn" class="underline">Connexion Google (à configurer)</button><button id="googleSignOut" class="underline">Déconnexion</button><span id="authStatus" aria-live="polite">Non connecté</span></div>
+        </section>
+
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow">
 
         <!-- ONGLET 1 : PRÉSENTATION -->
@@ -180,7 +185,7 @@
                         </span>
 
                         <h1 class="text-3xl sm:text-5xl font-black font-orbitron text-main-title leading-tight" id="hero-title">
-                            Système de Routage Mondial <br><span class="text-sub-title">&amp; Trafic Réel Dynamique</span>
+                            Système de Routage Mondial <br><span class="text-sub-title">&amp; Conditions de trajet estimées</span>
                         </h1>
 
                         <p class="text-body-p text-base leading-relaxed" id="hero-desc">
@@ -192,7 +197,7 @@
                         <div class="w-64 h-64 rounded-full bg-sky-600 flex flex-col items-center justify-center text-white shadow-xl text-center p-4">
                             <i data-lucide="globe-2" class="w-16 h-16 mb-2"></i>
                             <span class="font-orbitron font-bold text-lg" id="circle-title">BANQUE MONDIALE</span>
-                            <span class="text-xs opacity-90" id="circle-sub">7 Langues &amp; Trafic 5 Min</span>
+                            <span class="text-xs opacity-90" id="circle-sub">7 Langues &amp; Estimation de trajet</span>
                         </div>
                     </div>
                 </div>
@@ -366,7 +371,7 @@
             <div class="bg-slate-900 text-white p-3.5 rounded-2xl flex justify-between items-center px-6 border border-slate-800 shadow">
                 <div class="flex items-center gap-3 text-xs font-bold">
                     <i data-lucide="refresh-cw" class="w-4 h-4 text-sky-400 animate-spin"></i>
-                    <span id="txt-timer-label">Prochaine mise à jour du trafic réel :</span>
+                    <span id="txt-timer-label">Actualisation de l’itinéraire :</span>
                 </div>
                 <span id="trafficTimerDisplay" class="font-orbitron font-black text-sky-400 text-base">05:00</span>
             </div>
@@ -378,8 +383,8 @@
                         <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400" id="rt1-tag">Itinéraire #1 — Principal</span>
                         <span id="route-dist-1" class="text-xs font-bold font-orbitron text-slate-500">-- km</span>
                     </div>
-                    <h3 id="route-title-1" class="text-base font-black font-orbitron text-main-title mb-1">Voie Express Directe</h3>
-                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-1">Trafic Global</span> : <span id="traffic-val-1" class="text-emerald-600 dark:text-emerald-400 font-bold">Fluide</span></p>
+                    <h3 id="route-title-1" class="text-base font-black font-orbitron text-main-title mb-1">Itinéraire calculé</h3>
+                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-1">État indicatif</span> : <span id="traffic-val-1" class="text-emerald-600 dark:text-emerald-400 font-bold">Fluide</span></p>
 
                     <div class="bg-slate-100 dark:bg-slate-900 p-4 rounded-2xl text-center border border-slate-200 dark:border-slate-800">
                         <span class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider block" id="rt1-eta-lbl">Temps d'arrivée estimé</span>
@@ -395,8 +400,8 @@
                         <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-400" id="rt2-tag">Itinéraire #2 — Alternative</span>
                         <span id="route-dist-2" class="text-xs font-bold font-orbitron text-slate-500">-- km</span>
                     </div>
-                    <h3 id="route-title-2" class="text-base font-black font-orbitron text-main-title mb-1">Route Nationale</h3>
-                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-2">Trafic Global</span> : <span id="traffic-val-2" class="text-amber-600 dark:text-amber-400 font-bold">Ralentissement</span></p>
+                    <h3 id="route-title-2" class="text-base font-black font-orbitron text-main-title mb-1">Alternative non vérifiée</h3>
+                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-2">État indicatif</span> : <span id="traffic-val-2" class="text-amber-600 dark:text-amber-400 font-bold">Ralentissement</span></p>
 
                     <div class="bg-slate-100 dark:bg-slate-900 p-4 rounded-2xl text-center border border-slate-200 dark:border-slate-800">
                         <span class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider block" id="rt2-eta-lbl">Temps d'arrivée estimé</span>
@@ -412,8 +417,8 @@
                         <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-400" id="rt3-tag">Itinéraire #3 — Évitement</span>
                         <span id="route-dist-3" class="text-xs font-bold font-orbitron text-slate-500">-- km</span>
                     </div>
-                    <h3 id="route-title-3" class="text-base font-black font-orbitron text-main-title mb-1">Variante Régionale</h3>
-                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-3">Trafic Global</span> : <span id="traffic-val-3" class="text-indigo-600 dark:text-indigo-400 font-bold">Fluide</span></p>
+                    <h3 id="route-title-3" class="text-base font-black font-orbitron text-main-title mb-1">Alternative non disponible</h3>
+                    <p class="text-xs text-body-p mb-4"><span id="lbl-traffic-status-3">État indicatif</span> : <span id="traffic-val-3" class="text-indigo-600 dark:text-indigo-400 font-bold">Fluide</span></p>
 
                     <div class="bg-slate-100 dark:bg-slate-900 p-4 rounded-2xl text-center border border-slate-200 dark:border-slate-800">
                         <span class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider block" id="rt3-eta-lbl">Temps d'arrivée estimé</span>
@@ -429,7 +434,7 @@
                     <div class="flex items-center gap-2">
                         <span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">5</span>
                         <span class="text-sm font-bold font-orbitron text-main-title" id="map-legend">
-                            Carte Routière Réelle &amp; Suivi (Vert = Fluide | Orange = Modéré | Rouge = Dense)
+                            Carte et simulation de déplacement (les couleurs ne représentent pas des mesures de trafic en direct)
                         </span>
                     </div>
 
@@ -602,7 +607,7 @@
                                 <td class="p-3.5 font-mono text-amber-600 dark:text-amber-400">58 m</td>
                             </tr>
                             <tr>
-                                <td class="p-3.5 font-orbitron font-bold text-sky-600 dark:text-sky-400">90 km/h (Route Nationale)</td>
+                                <td class="p-3.5 font-orbitron font-bold text-sky-600 dark:text-sky-400">90 km/h (Alternative non vérifiée)</td>
                                 <td class="p-3.5 font-mono">25 m</td>
                                 <td class="p-3.5 font-mono">45 m</td>
                                 <td class="p-3.5 font-mono font-bold">70 m</td>
@@ -658,6 +663,13 @@
 
     </main>
 
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8" aria-label="Limites des données">
+      <div class="glass-card rounded-2xl p-5 text-sm leading-6">
+        <h2 class="font-bold text-base mb-2">À propos des estimations et des données</h2>
+        <p>Les itinéraires et durées sont calculés à partir du service de routage Open Source Routing Machine (OSRM) et de données cartographiques OpenStreetMap. Ils constituent des estimations et ne sont pas des mesures de circulation en temps réel. Les simulations, alertes indicatives et limites de vitesse affichées ne remplacent ni la signalisation officielle, ni les informations des autorités locales. Respectez toujours le code de la route et conduisez sans manipuler votre téléphone.</p>
+      </div>
+    </section>
+
     <!-- FOOTER CONFORME ADSENSE (À PROPOS, CONFIDENTIALITÉ, CONDITIONS D'UTILISATION, CONTACT) -->
     <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-10 text-xs text-slate-600 dark:text-slate-400">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -670,7 +682,7 @@
                         <span class="text-lg font-black font-orbitron text-main-title">TRAFIC<span class="text-sky-600 dark:text-sky-400">ALERTE</span></span>
                     </div>
                     <p class="leading-relaxed">
-                        Plateforme mondiale de routage OSRM, suivi GPS en temps réel, prévention des dépassements de vitesse et guides de sécurité routière en 7 langues.
+                        Outil de planification de trajets, de cartographie et de sensibilisation à la sécurité routière. La position n’est utilisée qu’avec l’autorisation du visiteur.
                     </p>
                 </div>
 
@@ -688,7 +700,7 @@
                 </div>
 
                 <div>
-                    <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Informations Légales & Conformité</h4>
+                    <h4 class="font-bold uppercase tracking-wider text-main-title mb-3">Informations légales</h4>
                     <ul class="space-y-2">
                         <li><button onclick="GlobalCore.openLegalModal('about')" class="hover:text-sky-500 transition underline">À propos de Trafic Alerte</button></li>
                         <li><a href="/privacy.html" class="hover:text-sky-500 transition underline">Politique de Confidentialité (Page Dédiée)</a></li>
@@ -700,11 +712,21 @@
             </div>
 
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p>&copy; 2026 Trafic Alerte v63 — Haykel Laouiti. Tous droits réservés.</p>
+                <p>&copy; 2026 Trafic Alerte — Haykel Laouiti. Tous droits réservés.</p>
                 <p class="text-slate-500 text-center sm:text-right">Avertissement : Respectez toujours la signalisation routière officielle en vigueur.</p>
             </div>
         </div>
-    </footer>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 flex flex-wrap gap-4"><a class="underline" href="/about.html">À propos</a><a class="underline" href="/privacy.html">Confidentialité</a><a class="underline" href="/terms.html">Conditions d’utilisation</a><a class="underline" href="mailto:haykellaouiti@gmail.com">Contact</a></div>
+    
+<section id="free-tools" class="max-w-6xl mx-auto px-6 py-12">
+ <div class="rounded-2xl border border-sky-500/30 bg-slate-900/70 p-6">
+  <p class="text-sky-300 font-semibold tracking-wide">OUTILS GRATUITS · FREE TOOLS</p>
+  <h2 class="text-2xl font-bold mt-2">Préparez mieux chaque déplacement</h2>
+  <p class="text-slate-300 mt-2">Calculez le budget carburant, estimez la distance d’arrêt et utilisez une checklist avant le départ. Disponible en français, anglais, espagnol et arabe.</p>
+  <a class="inline-flex mt-4 rounded-lg bg-sky-600 px-5 py-3 font-bold text-white" href="/tools/trip-planner.html">Ouvrir les calculateurs gratuits →</a>
+ </div>
+</section>
+</footer>
 
     <!-- MODALE LÉGALE ADSENSE -->
     <div id="legalModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4" onclick="if(event.target===this) GlobalCore.closeLegalModal()">
@@ -754,11 +776,11 @@
 
             const translations = {
                 fr: {
-                    subhead: "Noyau v63 — Multilingue Intégral & Banque Mondiale",
+                    subhead: "Outil de planification et de sécurité routière",
                     nav1: "Présentation", nav2: "Localisation", nav3: "Routage Intelligente", nav4: "Scanner Radar",
-                    heroTitle: "Système de Routage Mondial <br><span class='text-sub-title'>& Trafic Réel Dynamique</span>",
+                    heroTitle: "Système de Routage Mondial <br><span class='text-sub-title'>& Conditions de trajet estimées</span>",
                     heroDesc: "Banque mondiale complète de pays triés par ordre alphabétique, traduction intégrale des cartes et sélection directe de la destination sur la carte.",
-                    circleTitle: "BANQUE MONDIALE", circleSub: "7 Langues & Trafic 5 Min",
+                    circleTitle: "BANQUE MONDIALE", circleSub: "7 Langues & Estimation de trajet",
                     card1t: "1. Localisation", card1d: "Suivi GPS matériel.",
                     card2t: "2. Routage Intelligente", card2d: "Tous pays & Trafic 5 min.",
                     card3t: "3. Scanner Radar", card3d: "Alerte sonore de vitesse.",
@@ -767,15 +789,15 @@
                     routeTabTitle: "Module de Routage Mondial & Trafic", routeTabSub: "Sélectionnez par Continent / Pays / Villes ou directement par clic sur la carte :",
                     lblContinent: "Choix du Continent", lblCountry: "Choix du Pays", lblStart: "Point de Départ", lblEnd: "Point d'Arrivée",
                     summaryStart: "Départ:", summaryEnd: "Arrivée:", btnReactivate: "Réactiver Sélecteurs",
-                    btnGenerate: "Générer les 03 Itinéraires Détaillés (OSRM Real Route)", timerLabel: "Prochaine mise à jour du trafic réel :",
-                    mapLegend: "Carte Routière Réelle & Suivi (Vert = Fluide | Orange = Modéré | Rouge = Dense)",
+                    btnGenerate: "Générer les 03 Itinéraires Détaillés (OSRM Real Route)", timerLabel: "Actualisation de l’itinéraire :",
+                    mapLegend: "Carte Routière Réelle & Suivi (Couleurs indicatives, non issues de capteurs de trafic en direct)",
                     btnSimStart: "Lancer la Simulation", btnSimPause: "Pause",
                     radarTitle: "Scanner Radar & Vitesse Instantanée", radarSub: "Surveillance des radars et alertes sonores de vitesse.",
                     lblSpeedInst: "Vitesse Instantanée", lblSpeedLimit: "Limitation de vitesse :", lblSpeedTest: "Testeur de Vitesse (Simulation)",
                     txtRadarAlert: "ALERTE RADAR ! DÉPASSEMENT DE VITESSE !", lblRadarMap: "Carte des Radars", txtAudio: "Audio Actif",
                     rt1Tag: "Itinéraire #1 — Principal", rt2Tag: "Itinéraire #2 — Alternative", rt3Tag: "Itinéraire #3 — Évitement",
-                    rt1Title: "Voie Express Directe", rt2Title: "Route Nationale", rt3Title: "Variante Régionale",
-                    rtTrafficLbl: "Trafic Global", rtEtaLbl: "Temps d'arrivée estimé",
+                    rt1Title: "Itinéraire calculé", rt2Title: "Alternative non vérifiée", rt3Title: "Alternative non disponible",
+                    rtTrafficLbl: "État indicatif", rtEtaLbl: "Temps d'arrivée estimé",
                     stFluide: "Fluide", stSlow: "Ralentissement", stDense: "Dense"
                 },
                 ar: {
@@ -817,7 +839,7 @@
                     routeTabTitle: "Global Routing & Traffic Module", routeTabSub: "Select by Continent / Country / Cities or click directly on the map:",
                     lblContinent: "Select Continent", lblCountry: "Select Country", lblStart: "Starting Point", lblEnd: "Destination Point",
                     summaryStart: "Start:", summaryEnd: "Destination:", btnReactivate: "Reactivate Selectors",
-                    btnGenerate: "Generate 03 Detailed Routes (OSRM Real Route)", timerLabel: "Next live traffic update in:",
+                    btnGenerate: "Generate 03 Detailed Routes (OSRM Real Route)", timerLabel: "Next route recalculation in:",
                     mapLegend: "Real Road Map (Green = Clear | Orange = Moderate | Red = Heavy)",
                     btnSimStart: "Start Simulation", btnSimPause: "Pause",
                     radarTitle: "Radar Scanner & Instant Speed", radarSub: "Speed camera monitoring and acoustic alerts.",
@@ -1339,30 +1361,22 @@
                             document.getElementById('route-dist-1').innerText = `${distanceKm} km`;
                             document.getElementById('route-time-min-1').innerText = formatMinutes(baseDurationMins);
 
-                            document.getElementById('route-dist-2').innerText = `${Math.round(distanceKm * 1.08)} km`;
-                            document.getElementById('route-time-min-2').innerText = formatMinutes(Math.round(baseDurationMins * 1.12));
-
-                            document.getElementById('route-dist-3').innerText = `${Math.round(distanceKm * 1.15)} km`;
-                            document.getElementById('route-time-min-3').innerText = formatMinutes(Math.round(baseDurationMins * 1.20));
+                            // OSRM public route endpoint returns only the selected route here.
+                            // Never fabricate alternative route distances or travel times.
+                            document.getElementById('route-dist-2').innerText = 'Non disponible';
+                            document.getElementById('route-time-min-2').innerText = '—';
+                            document.getElementById('route-dist-3').innerText = 'Non disponible';
+                            document.getElementById('route-time-min-3').innerText = '—';
 
                             if (maps.route) {
                                 markers.routeSegments.forEach(s => maps.route.removeLayer(s));
                                 markers.routeSegments = [];
                                 if (markers.arrow) maps.route.removeLayer(markers.arrow);
 
-                                const colors = ['#10b981', '#f59e0b', '#ef4444', '#10b981', '#10b981'];
-                                const chunkSize = Math.max(3, Math.floor(state.routePath.length / 6));
-
-                                for (let i = 0; i < state.routePath.length - 1; i += chunkSize) {
-                                    const chunk = state.routePath.slice(i, i + chunkSize + 1);
-                                    if (chunk.length > 1) {
-                                        const colIndex = Math.floor(Math.sin(i + Date.now()/60000) * 2) + 2;
-                                        const col = colors[Math.min(Math.max(colIndex, 0), colors.length - 1)];
-
-                                        const seg = L.polyline(chunk, { color: col, weight: 7, opacity: 0.95 }).addTo(maps.route);
-                                        markers.routeSegments.push(seg);
-                                    }
-                                }
+                                // A single blue line represents the calculated route only.
+                                // It does not encode live traffic density.
+                                const seg = L.polyline(state.routePath, { color: '#0284c7', weight: 6, opacity: 0.9 }).addTo(maps.route);
+                                markers.routeSegments.push(seg);
 
                                 const arrowIcon = L.divIcon({ className: 'arrow-marker-icon', html: '🧭', iconSize: [32, 32] });
                                 markers.arrow = L.marker(c2, { icon: arrowIcon }).addTo(maps.route).bindPopup(`<b>Arrivée: ${state.endName}</b>`);
@@ -1432,15 +1446,8 @@
                         markers.radarPolyline = L.polyline([c1, c2], { color: '#0284c7', weight: 6, opacity: 0.9 }).addTo(maps.radar);
                     }
 
-                    const radarIcon = L.divIcon({ className: 'radar-marker-icon', html: '📷', iconSize: [28, 28] });
-                    const rLat = (c1[0] + c2[0]) / 2;
-                    const rLng = (c1[1] + c2[1]) / 2;
-
-                    const rm = L.marker([rLat, rLng], { icon: radarIcon }).addTo(maps.radar);
-                    rm.bindPopup(`<b>Radar Fixe Actif</b><br>Limitation : 110 km/h`);
-                    markers.radarMarkers.push(rm);
-
-                    document.getElementById('radarDistanceBadge').innerText = `Prochain Radar : 30 km`;
+                    // No verified speed-camera dataset is connected. Do not place fictitious cameras.
+                    document.getElementById('radarDistanceBadge').innerText = 'Données radars vérifiées indisponibles';
 
                     maps.radar.fitBounds(markers.radarPolyline.getBounds(), { padding: [40, 40] });
                     maps.radar.invalidateSize();
@@ -1469,7 +1476,7 @@
                 openLegalModal(type) {
                     const legalData = {
                         about: {
-                            title: "À propos de Trafic Alerte v63",
+                            title: "À propos de Trafic Alerte",
                             body: `
                                 <p><strong>Trafic Alerte</strong> est une application Web interactive d'aide à la navigation, de calcul d'itinéraires multi-variantes (propulsée par OSRM et OpenStreetMap) et de sensibilisation au respect des limitations de vitesse.</p>
                                 <p>Conçue pour les conducteurs internationaux, l'interface est intégralement traduite en 7 langues (Français, Arabe, Anglais, Portugais, Chinois, Japonais, Russe) et couvre les principales villes des six continents.</p>
@@ -1536,5 +1543,9 @@
             GlobalCore.checkSpeedRadar(0);
         };
     </script>
+
+<script type="module" src="/js/firebase-auth.js"></script>
+
+    <script type="module" src="./js/firebase-auth.js"></script>
 </body>
 </html>
